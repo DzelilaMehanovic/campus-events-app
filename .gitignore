@@ -1,0 +1,18 @@
+# Secrets – only config.example.php and .env.example are committed
+backend/config/config.php
+.env
+
+# Composer dependencies (run `composer install` to get them)
+backend/vendor/
+
+# Log files
+backend/logs/*
+!backend/logs/.gitkeep
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
+
+# PHPUnit cache
+backend/.phpunit.cache/
