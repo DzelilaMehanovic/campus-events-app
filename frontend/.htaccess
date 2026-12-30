@@ -1,0 +1,6 @@
+# The browser may keep a copy of our files, but must ask the server if it is still current
+# before using it (unchanged file -> short "304 Not Modified" answer, changed file -> new version).
+# Without this header browsers guess, and can keep showing old JS/HTML after a change or a deployment.
+<IfModule mod_headers.c>
+    Header set Cache-Control "no-cache"
+</IfModule>

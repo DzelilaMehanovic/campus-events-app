@@ -4,7 +4,7 @@
 const DashboardController = {
     init: function () {
         const user = Auth.getUser();
-        $("#dashboard-greeting").text("Welcome back, " + user.first_name + " 👋");
+        $("#dashboard-greeting").text("Welcome back localhost, " + user.first_name + " 👋");
 
         DashboardService.get(function (stats) {
             if (stats.role === Constants.ADMIN_ROLE) {
